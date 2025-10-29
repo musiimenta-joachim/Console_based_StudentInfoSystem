@@ -1,0 +1,39 @@
+Question 2: Student Information Management System (SIMS) in C# (65 Marks)
+The University of Saint Joseph Mbarara intends to develop a Student Information Management System (SIMS) to manage students, lecturers, courses, departments, and enrollments. The system should be a console-based application implemented in C#, demonstrating your expertise at object-oriented programming principles, including inheritance, polymorphism, interfaces, encapsulation, and composition.
+The system should support the following functionality:
+•	Adding and viewing students, lecturers, and courses.
+•	Enrolling students into courses and recording grades.
+•	Generating simple reports such as student GPA or a list of students in a course.
+•	Menu-driven console interaction.
+•	Storing all data in memory (bonus for file persistence).
+Use the information above to answer the questions that follow.
+
+a) Implement an abstract class Person with attributes common to all people in the system. Minimum property requirements for this class include Id, Name, and Email. (5 Marks)
+
+b) Define core classes Student, Lecturer, Course, Department, and Enrollment. For each class:
+•	Define attributes with private access modifiers. (5 Marks)
+•	Implement at least two methods or operations per class. (5 Marks)
+•	Establish relationships between classes using association, aggregation, or composition where applicable. (5 Marks)
+
+c) Implement encapsulation on at least two classes of the classes in (b) above by providing properties that control access to their private fields. (10 Marks)
+
+d) Define constructors for at least three core classes of your choice from (b) above, to include default and parameterized constructors. Demonstrate usage of each constructor. (10 Marks)
+
+e) To illustrate inheritance and polymorphism, do: (10 Marks)
+•	Extend the abstract Person class to create Student and Lecturer.
+•	Override at least one method in the extended classes to demonstrate polymorphic behavior.
+
+f) Implement an interface IReportable with a method signature GenerateReport().(4 Marks)
+•	Let Student and Course classes implement this interface, provide the code snippet for the Student and Course classes implementing IReportable. (4 Marks)
+•	For each of the classes above implementing this interface, provide the implementation of methods defined within the interface. (4 marks)
+
+g) Define an enumeration Grade for student assessment with constant grade values” A, B, C, D, F”, and a struct Term to represent an academic term(Year, Semester), demonstrate in your program how they are integrated within the Enrollment class. (5 Marks)
+
+h) Implement a menu-driven console interface that allows users to:
+•	Add or list students, lecturers, and courses
+•	Enroll students into courses
+•	Assign grades
+•	Generate reports and include input validation to prevent runtime errors. (10 Marks)
+
+i) Apply best practices for code quality and documentation:
+•	Use proper naming conventions, commenting, and XML-style documentation where appropriate. (2 Marks)
